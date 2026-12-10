@@ -1,0 +1,4 @@
+pandas
+nltk>=3.9
+scikit-learn
+jupyter

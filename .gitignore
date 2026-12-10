@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# dataset (not redistributed)
+data/*.csv
+data/*.xls
+data/*.zip
